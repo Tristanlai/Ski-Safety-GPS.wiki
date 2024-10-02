@@ -1,3 +1,3 @@
-### ## Welcome to the Ski-Safety-GPS wiki!
+### Welcome to the Ski-Safety-GPS wiki!
 
 
